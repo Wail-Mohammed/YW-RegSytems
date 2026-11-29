@@ -26,7 +26,7 @@
               </div>
             }
           }
-          @if (view() === 'waitlists') { <div class="notice">Join only a full section. Promotion checks queue order, available seats, holds, and prerequisites again. Remove an entry when a student leaves the queue.</div> }
+          @if (view() === 'waitlists') { <div class="notice">Join only a full section. Enroll checks queue order, available seats, holds, and prerequisites again. Remove an entry when a student leaves the queue.</div> }
           @if (view() === 'reports') { <div class="notice">Enrollment and available seats by section. Completed registrations count toward occupied seats; sections with no registrations are included.</div> }
           <section class="panel" [class.section-search]="view() === 'sections'">
             <div class="panel-heading"><div><h2>{{ panelTitle() }}</h2>@if (view() !== 'sections') { <p>{{ view() === 'students' ? 'Search by name, email, major, or student number.' : 'Use the filters below to find records.' }}</p> }</div><span class="count-label">{{ rows().length }} {{ rows().length === 1 ? 'result' : 'results' }}</span></div>
@@ -79,7 +79,7 @@
                   }
                   @case ('waitlists') {
                     <table><thead><tr><th>Position</th><th>Student</th><th>Section</th><th>Joined</th><th>Actions</th></tr></thead><tbody>
-                    @for (entry of waitlists(); track entry.student_id + ':' + entry.section_id) { <tr><td><strong>#{{ entry.position }}</strong></td><td><span class="cell-main">{{ entry.student_name }}</span><span class="cell-sub">Student #{{ entry.student_id }}</span></td><td><span class="course-code">{{ entry.course_code }} · {{ entry.section_number }}</span><span class="cell-main">{{ entry.title }}</span><span class="cell-sub">{{ entry.term_name }} {{ entry.year }}</span></td><td>{{ formatDate(entry.joined_at) }}</td><td><div class="action-group"><button class="button button-small button-primary" data-action="promote" [attr.data-id]="entry.student_id + ':' + entry.section_id" (click)="promote(entry)">Promote</button><button class="button button-small button-secondary" data-action="remove-waitlist" [attr.data-id]="entry.student_id + ':' + entry.section_id" (click)="removeWaitlist(entry)">Remove</button></div></td></tr> }
+                    @for (entry of waitlists(); track entry.student_id + ':' + entry.section_id) { <tr><td><strong>#{{ entry.position }}</strong></td><td><span class="cell-main">{{ entry.student_name }}</span><span class="cell-sub">Student #{{ entry.student_id }}</span></td><td><span class="course-code">{{ entry.course_code }} · {{ entry.section_number }}</span><span class="cell-main">{{ entry.title }}</span><span class="cell-sub">{{ entry.term_name }} {{ entry.year }}</span></td><td>{{ formatDate(entry.joined_at) }}</td><td><div class="action-group"><button class="button button-small button-primary" data-action="promote" [attr.data-id]="entry.student_id + ':' + entry.section_id" (click)="promote(entry)">Enroll</button><button class="button button-small button-secondary" data-action="remove-waitlist" [attr.data-id]="entry.student_id + ':' + entry.section_id" (click)="removeWaitlist(entry)">Remove</button></div></td></tr> }
                     </tbody></table>
                   }
                   @case ('reports') {
