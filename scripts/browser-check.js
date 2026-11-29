@@ -14,7 +14,8 @@ async function main(){
   if(!fs.existsSync(path.join(root,'dist/frontend/browser/index.html')))throw new Error('Run npm run build before the browser checks.');
   const database=`college_registration_browser_${process.pid}_${Date.now()}`;
   let dao,server,browser;const results=[];
-  const capture=path.join(root,'docs/screenshots');fs.mkdirSync(capture,{recursive:true});
+  const output=path.resolve(process.env.VERIFICATION_OUTPUT_DIR||path.join(root,'.local-verification'));
+  const capture=path.join(output,'screenshots');fs.mkdirSync(capture,{recursive:true});
   const record=name=>{results.push(name);console.log('PASS '+name);};
   try{
     await setupDatabase({...config.database,database},()=>{});dao=new AppDAO({...config.database,database});
@@ -143,7 +144,7 @@ async function main(){
     record('390px emulation supports readable navigation, section filters, reports, forms, Cancel, and internally scrolling tables; no physical phone claimed');
     const exceptions=browser.events.filter(e=>e.method==='Runtime.exceptionThrown');assert.equal(exceptions.length,0,JSON.stringify(exceptions));
     const summary={date:new Date().toISOString(),framework:'Angular '+angularVersion,browser:browser.version.product,userAgent:browser.version.userAgent,passed:results.length,results,physicalPhoneTested:false};
-    fs.writeFileSync(path.join(root,'docs/browser-results.json'),JSON.stringify(summary,null,2));
+    fs.writeFileSync(path.join(output,'browser-results.json'),JSON.stringify(summary,null,2));
     console.log(`Completed ${results.length} Angular browser checks.`);
   }finally{
     if(browser)await browser.close();
