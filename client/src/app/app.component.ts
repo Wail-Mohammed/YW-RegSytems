@@ -82,7 +82,14 @@ export class AppComponent implements OnInit {
   label(value: string): string { return value ? value[0] + value.slice(1).toLowerCase().replaceAll('_', ' ') : ''; }
   pillClass(status: string): string { return ({ ENROLLED: 'green', COMPLETED: 'teal', DROPPED: 'gray', WITHDRAWN: 'orange' } as Record<string, string>)[status] || 'gray'; }
   seatPercentage(row: Section): number { return Math.min(100, Math.max(0, row.occupied_seats / row.capacity * 100)); }
-  formatDate(value: string | null): string { return value || '—'; }
+  formatDate(value: string | null): string {
+    if (!value) return '—';
+    const date = new Date(value);
+    if (isNaN(date.getTime())) return value;
+    const day = date.toLocaleDateString('en-US', { year: 'numeric', month: '2-digit', day: '2-digit', timeZone: 'UTC' }).replace(/\//g, '-');
+    const time = date.toLocaleTimeString('en-US', { hour: 'numeric', minute: '2-digit', timeZone: 'UTC' });
+    return day + ' ' + time;
+  }
   private options<T>(rows: T[], value: (row: T) => string | number, label: (row: T) => string, placeholder: string): SelectOption[] { return [{ value: '', label: placeholder }, ...rows.map(row => ({ value: String(value(row)), label: label(row) }))]; }
   private select(name: string, label: string, options: SelectOption[], required = true, wide = false): FormField { return { name, label, type: 'select', options, required, wide }; }
   private values(row?: object): Record<string, string> { return Object.fromEntries(Object.entries(row || {}).map(([key, value]) => [key, value == null ? '' : String(value)])); }
