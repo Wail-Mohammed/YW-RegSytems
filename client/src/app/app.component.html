@@ -9,9 +9,15 @@
     </nav>
   </header>
   <div class="main-shell">
-    <div class="topbar"><div class="breadcrumb"><span>Registration</span><span>/</span><strong id="breadcrumb-view">{{ pageInfo().name }}</strong></div></div>
     <main #mainContent id="main" tabindex="-1">
-      <section class="page-heading"><div><p class="eyebrow">{{ selectedTerm() }}</p><h1 id="page-title">{{ pageInfo().name }}</h1><p>{{ pageInfo().description }}</p></div><div class="heading-actions">@if (pageInfo().action) { <button type="button" class="button button-primary" [attr.data-action]="actionId()" (click)="newRecord()"><app-icon name="plus" />{{ pageInfo().action }}</button> }</div></section>
+      <section class="page-heading">
+        <div class="page-intro">
+          <h1 id="page-title">{{ pageInfo().name }}</h1>
+          <p class="page-description">{{ pageInfo().description }}</p>
+          @if (appliedFilters()['term_id']) { <p class="term-context">Academic term: {{ selectedTerm() }}</p> }
+        </div>
+        <div class="heading-actions">@if (pageInfo().action) { <button type="button" class="button button-primary" [attr.data-action]="actionId()" (click)="newRecord()"><app-icon name="plus" />{{ pageInfo().action }}</button> }</div>
+      </section>
       <div id="page-content" aria-live="polite">
         @if (loading()) { <div class="loading-state"><span class="spinner"></span><p>Loading records…</p></div> }
         @else if (error()) { <div class="panel error-state"><app-icon name="info" /><h3>Records could not be loaded</h3><p>{{ error() }}</p><button class="button button-primary" type="button" (click)="initialize()">Try again</button></div> }

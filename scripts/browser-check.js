@@ -41,6 +41,9 @@ async function main(){
     assert.ok(angularVersion?.startsWith('22.'),'The served frontend must actually bootstrap Angular 22.');
     assert.equal(await browser.evaluate('document.querySelector(".brand").textContent.trim()'),'Academic Registration Portal');
     assert.equal(await browser.evaluate('document.querySelector("#connection-state")'),null);
+    assert.equal(await browser.evaluate('document.querySelectorAll("h1").length'),1);
+    assert.equal(await browser.evaluate('document.querySelector(".breadcrumb")'),null);
+    assert.equal(await browser.evaluate('document.querySelector(".term-context")'),null);
     assert.equal(await browser.evaluate('document.querySelectorAll("#page-content tbody tr").length'),26);
     assert.ok(await browser.evaluate('!!document.querySelector("#filter-instructor_id")'));
     await browser.screenshot(path.join(capture,'sections-desktop.png'));record('Angular 22 boots the desktop workspace with typed API data and instructor filtering');
@@ -130,9 +133,14 @@ async function main(){
     await browser.send('Emulation.setDeviceMetricsOverride',{width:390,height:844,deviceScaleFactor:1,mobile:true});
     await view('students');await open('[data-action="new-student"]');
     assert.ok(await browser.evaluate('document.querySelector("#app-dialog").getBoundingClientRect().width<=window.innerWidth'));
-    await click('#dialog-cancel');await view('reports');await browser.screenshot(path.join(capture,'narrow-viewport.png'));
-    assert.ok(await browser.evaluate('document.documentElement.scrollWidth <= window.innerWidth'));
-    record('390px emulation supports forms, Cancel, navigation, and internally scrolling tables; no physical phone claimed');
+    await click('#dialog-cancel');
+    for(const name of ['reports','sections']){
+      await view(name);
+      assert.ok(await browser.evaluate('document.documentElement.scrollWidth <= window.innerWidth'));
+    }
+    assert.ok(await browser.evaluate('Array.from(document.querySelectorAll("#navigation a")).every(link=>link.getBoundingClientRect().height>=44)'));
+    await browser.screenshot(path.join(capture,'narrow-viewport.png'));
+    record('390px emulation supports readable navigation, section filters, reports, forms, Cancel, and internally scrolling tables; no physical phone claimed');
     const exceptions=browser.events.filter(e=>e.method==='Runtime.exceptionThrown');assert.equal(exceptions.length,0,JSON.stringify(exceptions));
     const summary={date:new Date().toISOString(),framework:'Angular '+angularVersion,browser:browser.version.product,userAgent:browser.version.userAgent,passed:results.length,results,physicalPhoneTested:false};
     fs.writeFileSync(path.join(root,'docs/browser-results.json'),JSON.stringify(summary,null,2));
