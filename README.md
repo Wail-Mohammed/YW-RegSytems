@@ -102,7 +102,6 @@ team14.pdf                 Project report
 
 ## References
 
-- Wail Mohammed and Yesenia Ruiz, *College Course Registration System SRS, ER Design, and Database Schema*.
 - [Angular](https://angular.dev/overview), [version compatibility](https://angular.dev/reference/versions), [reactive forms](https://angular.dev/guide/forms/reactive-forms), and [HttpClient](https://angular.dev/guide/http).
 - [Node.js](https://nodejs.org/en/docs), [Express](https://expressjs.com/), [mysql2 prepared statements](https://sidorares.github.io/node-mysql2/docs/examples/queries/prepared-statements), and [MySQL constraints](https://dev.mysql.com/doc/refman/8.4/en/create-table-foreign-keys.html).
 - Codex: help with understanding the implementation.
