@@ -1,6 +1,6 @@
 DATABASE IMPLEMENTATION NOTES
 
-The relational design follows the supplied College Course Registration SRS (R01-R20,
+The relational design follows our College Course Registration SRS (R01-R20,
 P01-P12). Table names use plural snake_case for the JavaScript implementation.
 SQL files operate within the database selected by the application's configuration.
 schema.sql creates the ten tables; seed.sql inserts fictional demonstration data once
@@ -10,16 +10,15 @@ Implementation choices and changes:
 - Added course_code as a unique, user-facing catalog identifier (for example CS 101).
   course_id remains the primary key used by relationships.
 - students.major retains the optional major defined by R02 and the ER/schema.
-  A student has one free-text major (VARCHAR(120)); NULL means undeclared. This is
-  an explicit implementation assumption: R02 does not define a major catalog,
-  multiple majors, or a student-to-department relationship. A present value must
-  be nonblank. Matching a department's name does not create a foreign key.
+  A student has one free-text major (VARCHAR(120)); NULL means undeclared.
+  A present value must be nonblank. Major is a descriptive attribute without
+  a foreign-key relationship to departments.
 - WaitlistEntry stores only active entries. Position is computed by joined_at, then
   student_id; position and seat counts are not stored.
 - Waitlists have no configured size limit under R18/P08. Section capacity limits
   occupied seats; queue membership is tracked separately.
-- DATETIME fields represent UTC instants; the application should present timestamps
-  as ISO 8601 UTC. MySQL sessions and the seed script use UTC.
+- DATETIME fields represent UTC instants. MySQL sessions and the seed script
+  use UTC.
 
 Functional dependencies / 3NF:
 - departments: department_id -> name; name is an alternate key.

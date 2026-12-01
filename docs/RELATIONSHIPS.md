@@ -23,7 +23,7 @@ A student registers for a **section**, which identifies its catalog course, term
 
 The recursive prerequisite relationship uses two named roles. For example, `(course_id=2, prerequisite_id=1)` means CS 201 requires CS 101. It does not mean CS 101 requires CS 201. Both columns reference courses; their composite key prevents duplicate prerequisite links. The database rejects self-reference; the transaction checks cycles.
 
-Major remains one optional student attribute because the original schema models it that way. No student–department relationship or new major entity is introduced. `NULL` means undeclared. Final grades and hold-clearing times are also nullable for the reasons stated in the SRS.
+Major is an optional text attribute of students, with `NULL` meaning undeclared. It has no foreign-key relationship to departments. Final grades are nullable until completion; hold-clearing times are nullable while a hold is active.
 
 Section capacity, prerequisite satisfaction, active holds, and waitlist FIFO are business constraints across multiple rows. They are explained separately from static ER cardinalities and enforced in transactions. For example, a section’s 0..N registrations include dropped/history rows; capacity limits only ENROLLED and COMPLETED records under P07.
 
