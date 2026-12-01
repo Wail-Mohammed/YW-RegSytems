@@ -2,8 +2,6 @@
 
 **Team 14 — YW-RegSytems** · Wail Mohammed and Yesenia Ruiz
 
-[Project repository](https://github.com/Wail-Mohammed/YW-RegSytems) · [Editable ER and schema diagrams](docs/registration-design.drawio)
-
 ## Overview
 
 ### Application summary
@@ -245,7 +243,7 @@ The ER diagram shows one required parent for each child foreign key and zero or 
 
 ### Request and persistence flow
 
-Angular forms call the Express API in index.js through an injected, typed HttpClient service. Repository.js contains SQL and transaction workflows. DAO.js manages mysql2 connections and transactions. Backend validation rejects invalid values; parameter bindings separate values from SQL syntax; MySQL constraints enforce keys and local row rules. The interface displays success or error messages and reloads saved data.
+The backend follows the Express/Repository/DAO organization of the course's TodoMySQL starter. Angular forms call the Express API in index.js through an injected, typed HttpClient service. Repository.js contains SQL and transaction workflows. DAO.js manages mysql2 connections and transactions. Backend validation rejects invalid values; parameter bindings separate values from SQL syntax; MySQL constraints enforce keys and local row rules. The interface displays success or error messages and reloads saved data.
 
 ### Framework role
 
@@ -282,8 +280,6 @@ Install Node.js 24.15 or newer in the 24.x series and local MySQL. The README pr
 
 ### References and assistance
 
-- Team’s previous College Course Registration SRS, ER diagram, and relational schema, Wail Mohammed and Yesenia Ruiz.
-- Web_App_Assignment.pdf and TodoMySQL starter: original Express/public-folder organization and MySQL DAO/repository pattern. Angular replaces the plain client.
 - [Node.js documentation](https://nodejs.org/en/docs)
 - [Express documentation](https://expressjs.com/)
 - [mysql2 documentation](https://sidorares.github.io/node-mysql2/docs)
