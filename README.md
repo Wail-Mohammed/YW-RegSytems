@@ -6,7 +6,7 @@
 
 We built this application from our College Course Registration SRS, ER diagram, and database schema. It lets a registrar find course sections, maintain student and course records, register students, and view enrollment reports.
 
-[Project report](team14.pdf) · [ER diagram](docs/er-diagram.svg) · [Relationship constraints](docs/RELATIONSHIPS.md) · [SQL examples](docs/feature-queries.sql)
+[Project report](team14.pdf) · [ER diagram](docs/er-diagram.svg) · [Relational schema](docs/schema-diagram.svg) · [Editable diagrams](docs/registration-design.drawio) · [Relationship constraints](docs/RELATIONSHIPS.md) · [SQL examples](docs/feature-queries.sql)
 
 **Demo video:** not yet provided.
 
@@ -79,7 +79,9 @@ Forms provide validation, Cancel, and clear success and error messages. The serv
 
 ## Database design
 
-The ten tables are departments, students, instructors, terms, courses, sections, registrations, course_prerequisites, waitlist_entries, and student_holds. The report explains the functional dependencies and 3NF. Each relationship in the updated ER diagram identifies the required parent and optional child records, including both roles in the course prerequisite relationship.
+The ten tables are departments, students, instructors, terms, courses, sections, registrations, course_prerequisites, waitlist_entries, and student_holds. The report explains the functional dependencies and 3NF. The ER diagram uses Chen shapes with minimum/maximum participation labels. The relational schema shows all fields, keys, and foreign-key links.
+
+Open `docs/registration-design.drawio` in draw.io to edit its **ER model** and **Relational schema** pages. SVG copies are included for viewing.
 
 Documented refinements include consistent SQL names, a unique `course_code`, and `registration_id` for editing. The original student–section key remains enforced by a UNIQUE constraint. Major remains optional. ENROLLED and COMPLETED registrations occupy seats. The local application assumes an authorized registrar.
 

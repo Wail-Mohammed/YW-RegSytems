@@ -60,9 +60,10 @@ Relationship constraints / participation:
   course in the dependent role and one in the prerequisite role.
 - These children participate totally (1,1); each parent may have zero through
   many children (0,N), so parent participation is optional.
-- docs/er-diagram.svg and .mmd use Crow's Foot endpoint notation: || = exactly
-  one, o< = zero or many. Marks describe the entity at that endpoint as counted
-  from one instance of the opposite entity.
+- docs/er-diagram.svg uses Chen shapes and min/max participation labels beside
+  each entity: (1,1) = exactly one; (0,N) = optional, up to many. The relational
+  schema in docs/schema-diagram.svg shows all fields and FK-to-PK arrows.
+  Both diagrams are editable pages in docs/registration-design.drawio.
 - Registrations, waitlist entries, and prerequisite links resolve three M:N
   relationships. Registration has a surrogate primary key and a unique pair;
   waitlist and prerequisite relations have composite pair primary keys.

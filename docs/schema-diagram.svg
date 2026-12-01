@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2000 1480" role="img" aria-labelledby="title">
+<title id="title">Relational schema</title>
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M1,1 L9,5 L1,9" fill="none" stroke="#456d99" stroke-width="1.6"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/>
+<polyline points="820.5,429 820.5,443 65,443 65,195 593.5,195 593.5,177" fill="none" stroke="#456d99" stroke-width="1.5" marker-end="url(#arrow)"/>
+<polyline points="760.5,555 760.5,569 94,569 94,204 593.5,204 593.5,177" fill="none" stroke="#456d99" stroke-width="1.5" marker-end="url(#arrow)"/>
+<polyline points="745.5,807 745.5,821 123,821 123,573 563.5,573 563.5,555" fill="none" stroke="#456d99" stroke-width="1.5" marker-end="url(#arrow)"/>
+<polyline points="942.5,807 942.5,830 152,830 152,447 593.5,447 593.5,429" fill="none" stroke="#456d99" stroke-width="1.5" marker-end="url(#arrow)"/>
+<polyline points="1131.0,807 1131.0,839 181,839 181,699 555.0,699 555.0,681" fill="none" stroke="#456d99" stroke-width="1.5" marker-end="url(#arrow)"/>
+<polyline points="828.0,933 828.0,947 210,947 210,321 571.0,321 571.0,303" fill="none" stroke="#456d99" stroke-width="1.5" marker-end="url(#arrow)"/>
+<polyline points="1010.0,933 1010.0,956 239,956 239,825 571.0,825 571.0,807" fill="none" stroke="#456d99" stroke-width="1.5" marker-end="url(#arrow)"/>
+<polyline points="563.5,1059 563.5,1073 268,1073 268,582 563.5,582 563.5,555" fill="none" stroke="#456d99" stroke-width="1.5" marker-end="url(#arrow)"/>
+<polyline points="775.5,1059 775.5,1082 297,1082 297,591 563.5,591 563.5,555" fill="none" stroke="#456d99" stroke-width="1.5" marker-end="url(#arrow)"/>
+<polyline points="571.0,1185 571.0,1199 326,1199 326,330 571.0,330 571.0,303" fill="none" stroke="#456d99" stroke-width="1.5" marker-end="url(#arrow)"/>
+<polyline points="753.0,1185 753.0,1208 355,1208 355,834 571.0,834 571.0,807" fill="none" stroke="#456d99" stroke-width="1.5" marker-end="url(#arrow)"/>
+<polyline points="721.0,1311 721.0,1325 384,1325 384,339 571.0,339 571.0,303" fill="none" stroke="#456d99" stroke-width="1.5" marker-end="url(#arrow)"/>
+<text x="1100.0" y="42.5" text-anchor="middle" dominant-baseline="central" font-family="Arial" font-size="31" font-weight="bold" text-decoration="none" fill="#203047">College Course Registration — Relational Schema</text>
+<text x="650.0" y="100.5" text-anchor="middle" dominant-baseline="central" font-family="Arial" font-size="26" font-weight="bold" text-decoration="none" fill="#203047">departments</text>
+<rect x="480" y="125" width="227" height="52" fill="#f1f6fc" stroke="#203047" stroke-width="1.5"/>
+<text x="593.5" y="151.0" text-anchor="middle" dominant-baseline="central" font-family="Courier New" font-size="24" font-weight="normal" text-decoration="underline" fill="#203047">department_id</text>
+<rect x="707" y="125" width="150" height="52" fill="#f1f6fc" stroke="#203047" stroke-width="1.5"/>
+<text x="782.0" y="151.0" text-anchor="middle" dominant-baseline="central" font-family="Courier New" font-size="24" font-weight="normal" text-decoration="none" fill="#203047">name</text>
+<text x="1400.0" y="101.5" text-anchor="middle" dominant-baseline="central" font-family="Arial" font-size="18" font-weight="normal" text-decoration="none" fill="#203047">UQ: name</text>
+<text x="650.0" y="226.5" text-anchor="middle" dominant-baseline="central" font-family="Arial" font-size="26" font-weight="bold" text-decoration="none" fill="#203047">students</text>
+<rect x="480" y="251" width="182" height="52" fill="#f1f6fc" stroke="#203047" stroke-width="1.5"/>
+<text x="571.0" y="277.0" text-anchor="middle" dominant-baseline="central" font-family="Courier New" font-size="24" font-weight="normal" text-decoration="underline" fill="#203047">student_id</text>
+<rect x="662" y="251" width="182" height="52" fill="#f1f6fc" stroke="#203047" stroke-width="1.5"/>
+<text x="753.0" y="277.0" text-anchor="middle" dominant-baseline="central" font-family="Courier New" font-size="24" font-weight="normal" text-decoration="none" fill="#203047">first_name</text>
+<rect x="844" y="251" width="167" height="52" fill="#f1f6fc" stroke="#203047" stroke-width="1.5"/>
+<text x="927.5" y="277.0" text-anchor="middle" dominant-baseline="central" font-family="Courier New" font-size="24" font-weight="normal" text-decoration="none" fill="#203047">last_name</text>
+<rect x="1011" y="251" width="150" height="52" fill="#f1f6fc" stroke="#203047" stroke-width="1.5"/>
+<text x="1086.0" y="277.0" text-anchor="middle" dominant-baseline="central" font-family="Courier New" font-size="24" font-weight="normal" text-decoration="none" fill="#203047">email</text>
+<rect x="1161" y="251" width="150" height="52" fill="#f1f6fc" stroke="#203047" stroke-width="1.5"/>
+<text x="1236.0" y="277.0" text-anchor="middle" dominant-baseline="central" font-family="Courier New" font-size="24" font-weight="normal" text-decoration="none" fill="#203047">major?</text>
+<text x="1400.0" y="227.5" text-anchor="middle" dominant-baseline="central" font-family="Arial" font-size="18" font-weight="normal" text-decoration="none" fill="#203047">UQ: email</text>
+<text x="650.0" y="352.5" text-anchor="middle" dominant-baseline="central" font-family="Arial" font-size="26" font-weight="bold" text-decoration="none" fill="#203047">instructors</text>
+<rect x="480" y="377" width="227" height="52" fill="#f1f6fc" stroke="#203047" stroke-width="1.5"/>
+<text x="593.5" y="403.0" text-anchor="middle" dominant-baseline="central" font-family="Courier New" font-size="24" font-weight="normal" text-decoration="underline" fill="#203047">instructor_id</text>
+<rect x="707" y="377" width="227" height="52" fill="#f1f6fc" stroke="#203047" stroke-width="1.5"/>
+<text x="820.5" y="403.0" text-anchor="middle" dominant-baseline="central" font-family="Courier New" font-size="24" font-weight="normal" text-decoration="none" fill="#215da2">department_id</text>
+<rect x="934" y="377" width="182" height="52" fill="#f1f6fc" stroke="#203047" stroke-width="1.5"/>
+<text x="1025.0" y="403.0" text-anchor="middle" dominant-baseline="central" font-family="Courier New" font-size="24" font-weight="normal" text-decoration="none" fill="#203047">first_name</text>
+<rect x="1116" y="377" width="167" height="52" fill="#f1f6fc" stroke="#203047" stroke-width="1.5"/>
+<text x="1199.5" y="403.0" text-anchor="middle" dominant-baseline="central" font-family="Courier New" font-size="24" font-weight="normal" text-decoration="none" fill="#203047">last_name</text>
+<rect x="1283" y="377" width="150" height="52" fill="#f1f6fc" stroke="#203047" stroke-width="1.5"/>
+<text x="1358.0" y="403.0" text-anchor="middle" dominant-baseline="central" font-family="Courier New" font-size="24" font-weight="normal" text-decoration="none" fill="#203047">email</text>
+<text x="1400.0" y="353.5" text-anchor="middle" dominant-baseline="central" font-family="Arial" font-size="18" font-weight="normal" text-decoration="none" fill="#203047">UQ: email</text>
+<text x="650.0" y="478.5" text-anchor="middle" dominant-baseline="central" font-family="Arial" font-size="26" font-weight="bold" text-decoration="none" fill="#203047">courses</text>
+<rect x="480" y="503" width="167" height="52" fill="#f1f6fc" stroke="#203047" stroke-width="1.5"/>
+<text x="563.5" y="529.0" text-anchor="middle" dominant-baseline="central" font-family="Courier New" font-size="24" font-weight="normal" text-decoration="underline" fill="#203047">course_id</text>
+<rect x="647" y="503" width="227" height="52" fill="#f1f6fc" stroke="#203047" stroke-width="1.5"/>
+<text x="760.5" y="529.0" text-anchor="middle" dominant-baseline="central" font-family="Courier New" font-size="24" font-weight="normal" text-decoration="none" fill="#215da2">department_id</text>
+<rect x="874" y="503" width="197" height="52" fill="#f1f6fc" stroke="#203047" stroke-width="1.5"/>
+<text x="972.5" y="529.0" text-anchor="middle" dominant-baseline="central" font-family="Courier New" font-size="24" font-weight="normal" text-decoration="none" fill="#203047">course_code</text>
+<rect x="1071" y="503" width="150" height="52" fill="#f1f6fc" stroke="#203047" stroke-width="1.5"/>
+<text x="1146.0" y="529.0" text-anchor="middle" dominant-baseline="central" font-family="Courier New" font-size="24" font-weight="normal" text-decoration="none" fill="#203047">title</text>
+<rect x="1221" y="503" width="150" height="52" fill="#f1f6fc" stroke="#203047" stroke-width="1.5"/>
+<text x="1296.0" y="529.0" text-anchor="middle" dominant-baseline="central" font-family="Courier New" font-size="24" font-weight="normal" text-decoration="none" fill="#203047">credits</text>
+<text x="1400.0" y="479.5" text-anchor="middle" dominant-baseline="central" font-family="Arial" font-size="18" font-weight="normal" text-decoration="none" fill="#203047">UQ: course_code</text>
+<text x="650.0" y="604.5" text-anchor="middle" dominant-baseline="central" font-family="Arial" font-size="26" font-weight="bold" text-decoration="none" fill="#203047">terms</text>
+<rect x="480" y="629" width="150" height="52" fill="#f1f6fc" stroke="#203047" stroke-width="1.5"/>
+<text x="555.0" y="655.0" text-anchor="middle" dominant-baseline="central" font-family="Courier New" font-size="24" font-weight="normal" text-decoration="underline" fill="#203047">term_id</text>
+<rect x="630" y="629" width="150" height="52" fill="#f1f6fc" stroke="#203047" stroke-width="1.5"/>
+<text x="705.0" y="655.0" text-anchor="middle" dominant-baseline="central" font-family="Courier New" font-size="24" font-weight="normal" text-decoration="none" fill="#203047">name</text>
+<rect x="780" y="629" width="150" height="52" fill="#f1f6fc" stroke="#203047" stroke-width="1.5"/>
+<text x="855.0" y="655.0" text-anchor="middle" dominant-baseline="central" font-family="Courier New" font-size="24" font-weight="normal" text-decoration="none" fill="#203047">year</text>
+<rect x="930" y="629" width="182" height="52" fill="#f1f6fc" stroke="#203047" stroke-width="1.5"/>
+<text x="1021.0" y="655.0" text-anchor="middle" dominant-baseline="central" font-family="Courier New" font-size="24" font-weight="normal" text-decoration="none" fill="#203047">start_date</text>
+<rect x="1112" y="629" width="152" height="52" fill="#f1f6fc" stroke="#203047" stroke-width="1.5"/>
+<text x="1188.0" y="655.0" text-anchor="middle" dominant-baseline="central" font-family="Courier New" font-size="24" font-weight="normal" text-decoration="none" fill="#203047">end_date</text>
+<text x="1400.0" y="605.5" text-anchor="middle" dominant-baseline="central" font-family="Arial" font-size="18" font-weight="normal" text-decoration="none" fill="#203047">UQ: name, year</text>
+<text x="650.0" y="730.5" text-anchor="middle" dominant-baseline="central" font-family="Arial" font-size="26" font-weight="bold" text-decoration="none" fill="#203047">sections</text>
+<rect x="480" y="755" width="182" height="52" fill="#f1f6fc" stroke="#203047" stroke-width="1.5"/>
+<text x="571.0" y="781.0" text-anchor="middle" dominant-baseline="central" font-family="Courier New" font-size="24" font-weight="normal" text-decoration="underline" fill="#203047">section_id</text>
+<rect x="662" y="755" width="167" height="52" fill="#f1f6fc" stroke="#203047" stroke-width="1.5"/>
+<text x="745.5" y="781.0" text-anchor="middle" dominant-baseline="central" font-family="Courier New" font-size="24" font-weight="normal" text-decoration="none" fill="#215da2">course_id</text>
+<rect x="829" y="755" width="227" height="52" fill="#f1f6fc" stroke="#203047" stroke-width="1.5"/>
+<text x="942.5" y="781.0" text-anchor="middle" dominant-baseline="central" font-family="Courier New" font-size="24" font-weight="normal" text-decoration="none" fill="#215da2">instructor_id</text>
+<rect x="1056" y="755" width="150" height="52" fill="#f1f6fc" stroke="#203047" stroke-width="1.5"/>
+<text x="1131.0" y="781.0" text-anchor="middle" dominant-baseline="central" font-family="Courier New" font-size="24" font-weight="normal" text-decoration="none" fill="#215da2">term_id</text>
+<rect x="1206" y="755" width="242" height="52" fill="#f1f6fc" stroke="#203047" stroke-width="1.5"/>
+<text x="1327.0" y="781.0" text-anchor="middle" dominant-baseline="central" font-family="Courier New" font-size="24" font-weight="normal" text-decoration="none" fill="#203047">section_number</text>
+<rect x="1448" y="755" width="212" height="52" fill="#f1f6fc" stroke="#203047" stroke-width="1.5"/>
+<text x="1554.0" y="781.0" text-anchor="middle" dominant-baseline="central" font-family="Courier New" font-size="24" font-weight="normal" text-decoration="none" fill="#203047">meeting_time</text>
+<rect x="1660" y="755" width="152" height="52" fill="#f1f6fc" stroke="#203047" stroke-width="1.5"/>
+<text x="1736.0" y="781.0" text-anchor="middle" dominant-baseline="central" font-family="Courier New" font-size="24" font-weight="normal" text-decoration="none" fill="#203047">location</text>
+<rect x="1812" y="755" width="152" height="52" fill="#f1f6fc" stroke="#203047" stroke-width="1.5"/>
+<text x="1888.0" y="781.0" text-anchor="middle" dominant-baseline="central" font-family="Courier New" font-size="24" font-weight="normal" text-decoration="none" fill="#203047">capacity</text>
+<text x="1400.0" y="731.5" text-anchor="middle" dominant-baseline="central" font-family="Arial" font-size="18" font-weight="normal" text-decoration="none" fill="#203047">UQ: course_id, term_id, section_number</text>
+<text x="650.0" y="856.5" text-anchor="middle" dominant-baseline="central" font-family="Arial" font-size="26" font-weight="bold" text-decoration="none" fill="#203047">registrations</text>
+<rect x="480" y="881" width="257" height="52" fill="#f1f6fc" stroke="#203047" stroke-width="1.5"/>
+<text x="608.5" y="907.0" text-anchor="middle" dominant-baseline="central" font-family="Courier New" font-size="24" font-weight="normal" text-decoration="underline" fill="#203047">registration_id</text>
+<rect x="737" y="881" width="182" height="52" fill="#f1f6fc" stroke="#203047" stroke-width="1.5"/>
+<text x="828.0" y="907.0" text-anchor="middle" dominant-baseline="central" font-family="Courier New" font-size="24" font-weight="normal" text-decoration="none" fill="#215da2">student_id</text>
+<rect x="919" y="881" width="182" height="52" fill="#f1f6fc" stroke="#203047" stroke-width="1.5"/>
+<text x="1010.0" y="907.0" text-anchor="middle" dominant-baseline="central" font-family="Courier New" font-size="24" font-weight="normal" text-decoration="none" fill="#215da2">section_id</text>
+<rect x="1101" y="881" width="227" height="52" fill="#f1f6fc" stroke="#203047" stroke-width="1.5"/>
+<text x="1214.5" y="907.0" text-anchor="middle" dominant-baseline="central" font-family="Courier New" font-size="24" font-weight="normal" text-decoration="none" fill="#203047">registered_at</text>
+<rect x="1328" y="881" width="150" height="52" fill="#f1f6fc" stroke="#203047" stroke-width="1.5"/>
+<text x="1403.0" y="907.0" text-anchor="middle" dominant-baseline="central" font-family="Courier New" font-size="24" font-weight="normal" text-decoration="none" fill="#203047">status</text>
+<rect x="1478" y="881" width="212" height="52" fill="#f1f6fc" stroke="#203047" stroke-width="1.5"/>
+<text x="1584.0" y="907.0" text-anchor="middle" dominant-baseline="central" font-family="Courier New" font-size="24" font-weight="normal" text-decoration="none" fill="#203047">final_grade?</text>
+<text x="1400.0" y="857.5" text-anchor="middle" dominant-baseline="central" font-family="Arial" font-size="18" font-weight="normal" text-decoration="none" fill="#203047">UQ: student_id, section_id</text>
+<text x="650.0" y="982.5" text-anchor="middle" dominant-baseline="central" font-family="Arial" font-size="26" font-weight="bold" text-decoration="none" fill="#203047">course_prerequisites</text>
+<rect x="480" y="1007" width="167" height="52" fill="#f1f6fc" stroke="#203047" stroke-width="1.5"/>
+<text x="563.5" y="1033.0" text-anchor="middle" dominant-baseline="central" font-family="Courier New" font-size="24" font-weight="normal" text-decoration="underline" fill="#215da2">course_id</text>
+<rect x="647" y="1007" width="257" height="52" fill="#f1f6fc" stroke="#203047" stroke-width="1.5"/>
+<text x="775.5" y="1033.0" text-anchor="middle" dominant-baseline="central" font-family="Courier New" font-size="24" font-weight="normal" text-decoration="underline" fill="#215da2">prerequisite_id</text>
+<text x="650.0" y="1108.5" text-anchor="middle" dominant-baseline="central" font-family="Arial" font-size="26" font-weight="bold" text-decoration="none" fill="#203047">waitlist_entries</text>
+<rect x="480" y="1133" width="182" height="52" fill="#f1f6fc" stroke="#203047" stroke-width="1.5"/>
+<text x="571.0" y="1159.0" text-anchor="middle" dominant-baseline="central" font-family="Courier New" font-size="24" font-weight="normal" text-decoration="underline" fill="#215da2">student_id</text>
+<rect x="662" y="1133" width="182" height="52" fill="#f1f6fc" stroke="#203047" stroke-width="1.5"/>
+<text x="753.0" y="1159.0" text-anchor="middle" dominant-baseline="central" font-family="Courier New" font-size="24" font-weight="normal" text-decoration="underline" fill="#215da2">section_id</text>
+<rect x="844" y="1133" width="167" height="52" fill="#f1f6fc" stroke="#203047" stroke-width="1.5"/>
+<text x="927.5" y="1159.0" text-anchor="middle" dominant-baseline="central" font-family="Courier New" font-size="24" font-weight="normal" text-decoration="none" fill="#203047">joined_at</text>
+<text x="650.0" y="1234.5" text-anchor="middle" dominant-baseline="central" font-family="Arial" font-size="26" font-weight="bold" text-decoration="none" fill="#203047">student_holds</text>
+<rect x="480" y="1259" width="150" height="52" fill="#f1f6fc" stroke="#203047" stroke-width="1.5"/>
+<text x="555.0" y="1285.0" text-anchor="middle" dominant-baseline="central" font-family="Courier New" font-size="24" font-weight="normal" text-decoration="underline" fill="#203047">hold_id</text>
+<rect x="630" y="1259" width="182" height="52" fill="#f1f6fc" stroke="#203047" stroke-width="1.5"/>
+<text x="721.0" y="1285.0" text-anchor="middle" dominant-baseline="central" font-family="Courier New" font-size="24" font-weight="normal" text-decoration="none" fill="#215da2">student_id</text>
+<rect x="812" y="1259" width="150" height="52" fill="#f1f6fc" stroke="#203047" stroke-width="1.5"/>
+<text x="887.0" y="1285.0" text-anchor="middle" dominant-baseline="central" font-family="Courier New" font-size="24" font-weight="normal" text-decoration="none" fill="#203047">reason</text>
+<rect x="962" y="1259" width="167" height="52" fill="#f1f6fc" stroke="#203047" stroke-width="1.5"/>
+<text x="1045.5" y="1285.0" text-anchor="middle" dominant-baseline="central" font-family="Courier New" font-size="24" font-weight="normal" text-decoration="none" fill="#203047">placed_at</text>
+<rect x="1129" y="1259" width="197" height="52" fill="#f1f6fc" stroke="#203047" stroke-width="1.5"/>
+<text x="1227.5" y="1285.0" text-anchor="middle" dominant-baseline="central" font-family="Courier New" font-size="24" font-weight="normal" text-decoration="none" fill="#203047">cleared_at?</text>
+<text x="1100.0" y="1420.0" text-anchor="middle" dominant-baseline="central" font-family="Arial" font-size="23" font-weight="normal" text-decoration="none" fill="#203047">Underlined = primary key; blue = foreign key; ? = nullable; UQ = unique key.</text>
+<text x="1100.0" y="1456.0" text-anchor="middle" dominant-baseline="central" font-family="Arial" font-size="21" font-weight="normal" text-decoration="none" fill="#203047">Arrows point from each foreign-key field to its referenced primary-key field.</text>
+</svg>

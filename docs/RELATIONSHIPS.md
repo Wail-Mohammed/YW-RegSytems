@@ -1,6 +1,8 @@
 # Relationship constraints
 
-The ER diagram uses Crow’s Foot notation. `||` means exactly one (1..1); `o{` means zero or many (0..N). Read the symbol next to an entity as the number of those entities related to one entity at the other end.
+The ER model uses Chen notation: rectangles for entities, diamonds for relationships, and ovals for selected attributes. Underlined attributes are entity keys. A `(1,1)` label beside an entity means every instance participates exactly once in that relationship; `(0,N)` means participation is optional and may occur many times. Both roles of REQUIRES are labeled separately.
+
+REGISTERS maps to `registrations`, WAITLISTS maps to `waitlist_entries`, and REQUIRES maps to `course_prerequisites`. The relational schema diagram shows every field and all twelve foreign keys. The table below describes those physical parent/child references.
 
 | Parent → child | Children for one parent | Parents for one child | Enforced reference / SRS |
 |---|---|---|---|
@@ -27,4 +29,4 @@ Major is an optional text attribute of students, with `NULL` meaning undeclared.
 
 Section capacity, prerequisite satisfaction, active holds, and waitlist FIFO are business constraints across multiple rows. They are explained separately from static ER cardinalities and enforced in transactions. For example, a section’s 0..N registrations include dropped/history rows; capacity limits only ENROLLED and COMPLETED records under P07.
 
-The diagram is `er-diagram.svg`; `er-diagram.mmd` is editable Mermaid source. `sql/schema.sql` specifies the attributes, keys, and constraints. The report documents naming changes and added identifiers.
+The diagrams are `er-diagram.svg` and `schema-diagram.svg`. Both editable pages are in `registration-design.drawio`. `sql/schema.sql` specifies the attributes, keys, and constraints. The report documents naming changes and added identifiers.
