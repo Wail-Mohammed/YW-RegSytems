@@ -6,7 +6,7 @@
 
 We built this application from our College Course Registration SRS, ER diagram, and database schema. It lets a registrar find course sections, maintain student and course records, register students, and view enrollment reports.
 
-[Project report](team14.pdf) · [ER diagram](docs/er-diagram.svg) · [Relational schema](docs/schema-diagram.svg) · [Editable diagrams](docs/registration-design.drawio) · [Relationship constraints](docs/RELATIONSHIPS.md) · [SQL examples](docs/feature-queries.sql)
+[Project report](team14.pdf) · [Report Markdown](team14.md) · [ER diagram](docs/er-diagram.svg) · [Relational schema](docs/schema-diagram.svg) · [Editable diagrams](docs/registration-design.drawio) · [Relationship constraints](docs/RELATIONSHIPS.md) · [SQL examples](docs/feature-queries.sql)
 
 **Demo video:** not yet provided.
 
@@ -98,6 +98,7 @@ sql/seed.sql               Sample records
 docs/                      ER sources, relationship notes, and SQL examples
 scripts/                   Database setup and development utilities
 team14.pdf                 Project report
+team14.md                  Editable report source
 ```
 
 ## References
