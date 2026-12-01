@@ -4,8 +4,6 @@
 
 **Team 14 — YW-RegSytems**
 
-Instructor: Tian Zhou
-
 We built this application from our College Course Registration SRS, ER diagram, and database schema. It lets a registrar find course sections, maintain student and course records, register students, and view enrollment reports.
 
 [Project report](team14.pdf) · [ER diagram](docs/er-diagram.svg) · [Relationship constraints](docs/RELATIONSHIPS.md) · [SQL examples](docs/feature-queries.sql)
