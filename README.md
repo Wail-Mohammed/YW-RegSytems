@@ -96,24 +96,9 @@ config.js                  Local configuration
 sql/schema.sql             Tables, keys, and constraints
 sql/seed.sql               Sample records
 docs/                      ER sources, relationship notes, and SQL examples
-test/                      Validation and database integration tests
 scripts/                   Database setup and development utilities
 team14.pdf                 Project report
 ```
-
-## Testing
-
-```sh
-npm test
-npm run check
-npm run build
-npm run test:integration
-npm run test:browser
-```
-
-Testing on macOS 26.7 with Chrome 158 passed seven validation, twelve MySQL integration, and seventeen browser checks. Cases covered invalid inputs, duplicate keys, foreign-key violations, business constraints, saved changes after reload, and SQL reports. Wide-screen and 390px viewport checks passed; a physical phone has not been tested.
-
-Integration and browser checks use temporary databases and require CREATE/DROP DATABASE permission. Browser checks require Chrome and a completed Angular build.
 
 ## References
 
