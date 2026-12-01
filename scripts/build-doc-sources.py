@@ -32,11 +32,11 @@ relationships=[]
 for parent,child,points,label,lx,ly in edges:
  relationships.append({'parent':parent,'child':child,'points':points,'label':label,'lx':lx,'ly':ly,'startCardinality':'1','endCardinality':'0..N'})
 svg=['<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1660 1030" role="img" aria-labelledby="title desc">',
- '<title id="title">College Course Registration: clarified ER relationship constraints</title>',
+ '<title id="title">College Course Registration: ER relationship constraints</title>',
  '<desc id="desc">Crow\'s Foot notation. Every child belongs to exactly one parent; each parent may have zero or many children. Two separately labeled roles resolve the recursive course prerequisite relationship.</desc>',
  '<rect width="1660" height="1030" fill="#fafaf7"/>',
  '<style>text{font-family:Arial,Helvetica,sans-serif;fill:#183f39}.table{font-size:20px;font-weight:700}.field{font-size:16px}.rel{font-size:15px;paint-order:stroke;stroke:#fafaf7;stroke-width:5;stroke-linejoin:round}.edge{fill:none;stroke:#557e73;stroke-width:2}.mark{fill:none;stroke:#234e42;stroke-width:2}</style>',
- '<text x="40" y="44" font-size="27" font-weight="bold">College Course Registration — clarified relationship constraints</text>']
+ '<text x="40" y="44" font-size="27" font-weight="bold">College Course Registration — relationship constraints</text>']
 def line(x1,y1,x2,y2,cls='mark'):
  return f'<line class="{cls}" x1="{x1}" y1="{y1}" x2="{x2}" y2="{y2}"/>'
 def marker(point,inside,many):

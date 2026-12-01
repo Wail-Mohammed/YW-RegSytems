@@ -77,7 +77,7 @@ In IntelliJ, open the project folder, select Node 24 as the JavaScript runtime, 
 | Enroll students, enter grades, and manage holds and queues | Registrations; Student holds; Waitlists | Transactional INSERT and UPDATE with eligibility checks |
 | Compare enrollment, capacity, and available seats | Reports | GROUP BY with aggregate functions |
 
-Forms provide validation, Cancel, and clear feedback. The server validates inputs and binds values to SQL parameters. Enrollment checks holds, passing prerequisites, capacity, and queue order inside transactions.
+Forms provide validation, Cancel, and clear success and error messages. The server validates inputs and binds values to SQL parameters. Enrollment checks holds, passing prerequisites, capacity, and queue order inside transactions.
 
 ## Database design
 
