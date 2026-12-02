@@ -9,7 +9,7 @@ We built this application from our College Course Registration SRS, ER diagram, 
 [Project report](team14.pdf) · [Report Markdown](team14.md) · [ER diagram](docs/er-diagram.svg) · [Relational schema](docs/schema-diagram.svg) · [Editable diagrams](docs/registration-design.drawio) · [Relationship constraints](docs/RELATIONSHIPS.md) · [SQL examples](docs/feature-queries.sql)
 
 **Demo video:** browser demo: https://youtu.be/DVBi-XQigKk
-                mobile demo: https://www.youtube.com/shorts/TAUYvbugk1A?feature=share
+mobile demo: https://www.youtube.com/shorts/TAUYvbugk1A?feature=share
 
 ## Architecture
 
