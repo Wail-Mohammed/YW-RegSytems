@@ -304,7 +304,7 @@ The Angular production build completed successfully. Desktop and narrow browser 
 <img width="1206" height="2486" alt="IMG_6070" src="https://github.com/user-attachments/assets/fa3382f0-2264-4887-a59e-5ab1dc334433" />
 <img width="1206" height="2436" alt="IMG_6069" src="https://github.com/user-attachments/assets/7350d3c2-c3d7-4629-987e-3d6f0f81fe57" />
 
-*Figure 10: Mobile Demo screenshots have to scrol to the right to see the rest of the table*
+*Figure 10: Mobile Demo screenshots have to scroll to the right to see the rest of the table*
 
 ## Setup and references
 
