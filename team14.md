@@ -303,7 +303,7 @@ Missing required fields, invalid values, duplicate keys, and invalid foreign-key
 
 <img width="1772" height="598" alt="image" src="https://github.com/user-attachments/assets/d93e5c6d-4116-4fb4-9231-b3cb2e5738ee" />
 
-*Figure 10: SQL confirmation of updated student major.*
+*Figure 10: SQL confirmation of updated student major from figure 7.*
 
 The Angular production build completed successfully. Desktop and narrow browser layouts were checked. 
 
