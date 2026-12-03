@@ -23,7 +23,7 @@ The Angular frontend sends requests to Express. The server runs SQL through `Rep
 
 ## Prerequisites
 
-- Node.js 24.15 or newer in the 24.x series
+- Node.js 22.22.3+ (22.x), 24.15.0+ (24.x), or 26.x; Node 24 is recommended
 - MySQL 8.0.16 or newer, installed and running locally
 - npm and a modern browser
 
@@ -63,7 +63,7 @@ npm start
 
 Open **http://localhost:8002/**. This command builds Angular and starts Express. Use Ctrl+C to stop it. To use a different port, change `PORT` in `.env`.
 
-In IntelliJ, open the project folder, select Node 24 as the JavaScript runtime, and run the `start` npm script.
+In IntelliJ, open the project folder, select a supported Node.js runtime (Node 24 recommended), and run the `start` npm script.
 
 ## Features and SQL operations
 
