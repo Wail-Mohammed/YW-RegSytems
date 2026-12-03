@@ -9,6 +9,8 @@
 Academic Registration Portal implements the college course-registration database from our previous SRS and ER assignment. A registrar uses a browser to search course sections, maintain students and courses, enroll students, update statuses and grades, manage holds and waitlists, and review rosters, schedules, and enrollment totals. Angular 22 and TypeScript 6 provide the interface, compiled to JavaScript, HTML, and CSS. Node.js and Express handle requests; local MySQL stores the records.
 <img width="1532" height="888" alt="image" src="https://github.com/user-attachments/assets/2a541b04-39f1-4e26-b221-38129f14e880" />
 
+*Figure 1: Overview of Application*
+
 ### Connection to our earlier design
 
 The same ten relations remain: department, student, instructor, term, course, section, registration, course prerequisite, waitlist entry, and student hold. The implementation keeps catalog courses separate from term-specific sections and uses association tables for registrations, prerequisites, and queues. It implements the stated meanings of seat occupancy, passing grades, active holds, and latest registration status.
@@ -287,7 +289,7 @@ README.md explains prerequisites, configuration, setup and startup. client/src c
 
 Searches, joined rosters and registration histories, and grouped enrollment reports returned the expected records. A new student and course were added and edited through the browser forms. Both changes remained visible after reloading the pages.
 
-A fresh connection in MySQL Workbench confirmed the student's updated major, Mathematics, and the course's updated title and credit value of 4. Workbench also returned results for the JOIN and GROUP BY queries. These SQL checks used Workbench's built-in scripting interface. Existing student and course records were left unchanged.
+A fresh connection in MySQL Workbench confirmed the student's updated major, Computer Science, and the course's updated title and credit value of 4. Workbench also returned results for the JOIN and GROUP BY queries. These SQL checks used Workbench's built-in scripting interface. Existing student and course records were left unchanged.
 
 Missing required fields, invalid values, duplicate keys, and invalid foreign-key references were checked. Cancel closed unfinished forms without saving. Holds, prerequisites, section capacity, and waitlist ordering were checked, including rollback when an operation could not complete.
 
@@ -304,7 +306,7 @@ The Angular production build completed successfully. Desktop and narrow browser 
 <img width="1206" height="2486" alt="IMG_6070" src="https://github.com/user-attachments/assets/fa3382f0-2264-4887-a59e-5ab1dc334433" />
 <img width="1206" height="2436" alt="IMG_6069" src="https://github.com/user-attachments/assets/7350d3c2-c3d7-4629-987e-3d6f0f81fe57" />
 
-*Figure 10: Mobile Demo screenshots have to scroll to the right to see the rest of the table*
+*Figure 10: Mobile layout. The table scrolls horizontally on narrow screens.*
 
 ## Setup and references
 
