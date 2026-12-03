@@ -301,12 +301,16 @@ Missing required fields, invalid values, duplicate keys, and invalid foreign-key
 
 *Figure 9: Shows error when trying to add an empty course.*
 
+<img width="1772" height="598" alt="image" src="https://github.com/user-attachments/assets/d93e5c6d-4116-4fb4-9231-b3cb2e5738ee" />
+
+*Figure 10: SQL confirmation of updated student major.*
+
 The Angular production build completed successfully. Desktop and narrow browser layouts were checked. 
 
 <img width="1206" height="2486" alt="IMG_6070" src="https://github.com/user-attachments/assets/fa3382f0-2264-4887-a59e-5ab1dc334433" />
 <img width="1206" height="2436" alt="IMG_6069" src="https://github.com/user-attachments/assets/7350d3c2-c3d7-4629-987e-3d6f0f81fe57" />
 
-*Figure 10: Mobile layout. The table scrolls horizontally on narrow screens.*
+*Figure 11: Mobile layout. The table scrolls horizontally on narrow screens.*
 
 ## Setup and references
 
