@@ -47,6 +47,20 @@ Create a local configuration file:
 cp .env.example .env
 ```
 
+If `.env.example` is missing, create `.env` in the application folder with these lines:
+
+```dotenv
+DB_HOST=127.0.0.1
+DB_PORT=3306
+DB_USER=root
+DB_PASSWORD=
+DB_NAME=college_registration
+HOST=127.0.0.1
+PORT=8002
+```
+
+Set `DB_PASSWORD` to your MySQL password; leave it blank only if your local MySQL account has no password.
+
 Enter your MySQL host, port, username, password, and database name in `.env`. Then create the database and load the sample records:
 
 ```sh
