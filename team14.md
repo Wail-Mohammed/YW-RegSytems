@@ -289,7 +289,11 @@ Missing required fields, invalid values, duplicate keys, and invalid foreign-key
 *Figure 8: Shows error when trying to add duplicate email.*
 <img width="965" height="669" alt="Screenshot 2026-12-02 at 8 18 40 PM" src="https://github.com/user-attachments/assets/89b5470c-9c91-4698-8982-2787b44886df" />
 *Figure 9: Shows error when trying to add an empty course.*
-The Angular production build completed successfully. Desktop and narrow browser layouts were checked. No physical iPhone or Android test has been completed.
+The Angular production build completed successfully. Desktop and narrow browser layouts were checked. 
+
+<img width="1206" height="2486" alt="IMG_6070" src="https://github.com/user-attachments/assets/fa3382f0-2264-4887-a59e-5ab1dc334433" />
+<img width="1206" height="2436" alt="IMG_6069" src="https://github.com/user-attachments/assets/7350d3c2-c3d7-4629-987e-3d6f0f81fe57" />
+*Figure 10: Mobile Demo screenshots have to scrol to the right to see the rest of the table*
 
 ## Setup and references
 
@@ -299,7 +303,9 @@ Install Node.js 24.15 or newer in the 24.x series and local MySQL. The README pr
 
 ### Demo video
 
-**Demo video:** not yet provided.
+**Demo video:** - [Desktop demo](https://youtu.be/DVBi-XQigKk)
+
+**Mobile Demo video:** - [Mobile demo](https://www.youtube.com/shorts/TAUYvbugk1A)
 
 ### References and assistance
 
