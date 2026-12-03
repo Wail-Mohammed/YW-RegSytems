@@ -160,7 +160,7 @@ A registrar can filter by course text and term and see descriptive information f
 
 <img width="1504" height="569" alt="Screenshot 2026-12-02 at 7 59 12 PM" src="https://github.com/user-attachments/assets/856c566d-bcb2-4382-b3ea-301efe524c6d" />
 
-* Figure 2: Section search filtered by department. *
+*Figure 2: Section search filtered by department. *
    
 ### Student schedule/history
 
