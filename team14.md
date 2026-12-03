@@ -7,6 +7,7 @@
 ### Application summary
 
 Academic Registration Portal implements the college course-registration database from our previous SRS and ER assignment. A registrar uses a browser to search course sections, maintain students and courses, enroll students, update statuses and grades, manage holds and waitlists, and review rosters, schedules, and enrollment totals. Angular 22 and TypeScript 6 provide the interface, compiled to JavaScript, HTML, and CSS. Node.js and Express handle requests; local MySQL stores the records.
+<img width="1532" height="888" alt="image" src="https://github.com/user-attachments/assets/2a541b04-39f1-4e26-b221-38129f14e880" />
 
 ### Connection to our earlier design
 
