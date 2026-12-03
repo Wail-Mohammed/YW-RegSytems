@@ -159,7 +159,9 @@ ORDER BY c.course_code, s.section_number;
 A registrar can filter by course text and term and see descriptive information from five tables. The database performs the join and filtering. Instructor and department filters use the same parameterized pattern. Seat counts are computed from registration statuses, not from a stored counter.
 
 <img width="1504" height="569" alt="Screenshot 2026-12-02 at 7 59 12 PM" src="https://github.com/user-attachments/assets/856c566d-bcb2-4382-b3ea-301efe524c6d" />
- * Figure 2: Section search filtered by department. *
+
+* Figure 2: Section search filtered by department. *
+   
 ### Student schedule/history
 
 ```sql
