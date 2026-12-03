@@ -207,6 +207,7 @@ ORDER BY d.name, c.course_code, s.section_number;
 GROUP BY creates one row per section. Conditional SUM counts seat-occupying and enrolled registrations. The LEFT JOIN includes sections with no registrations. This helps the registrar compare section demand without confusing historical dropped rows with occupied seats.
 
 <img width="1115" height="775" alt="Screenshot 2026-12-02 at 8 15 22 PM" src="https://github.com/user-attachments/assets/876cf4a0-5854-4e51-91cf-f8f25291964a" />
+
 *Figure 4: Reports of courses grouped by term and department*
 
 ### INSERT and UPDATE across two distinct tables
@@ -228,10 +229,15 @@ WHERE course_id = ?;
 Separate forms add and edit student and course records. The server validates required fields, ranges, and IDs, and binds user values. The UPDATE targets the selected primary key. Duplicate email/code and missing foreign-key references return clear errors. Registration, grade, hold, section, prerequisite, and queue workflows provide further modifications.
 
 <img width="979" height="540" alt="Screenshot 2026-12-02 at 8 16 57 PM" src="https://github.com/user-attachments/assets/a735dfa3-aaf0-4d4e-9de4-4e1dd9cbfb23" />
+
 *Figure 5: Adding a student*
+
 <img width="1124" height="137" alt="Screenshot 2026-12-02 at 8 17 20 PM" src="https://github.com/user-attachments/assets/3b3c1593-072f-4020-9baa-5add4d299338" />
+
 *Figure 6: Confirmed new student was added.*
+
 <img width="1114" height="118" alt="Screenshot 2026-12-02 at 8 17 51 PM" src="https://github.com/user-attachments/assets/83fb15a6-a4f8-489d-967d-b89d22f292ed" />
+
 *Figure 7: Updated student.*
 
 ## Registration rules and sample data
@@ -286,13 +292,18 @@ A fresh connection in MySQL Workbench confirmed the student's updated major, Mat
 Missing required fields, invalid values, duplicate keys, and invalid foreign-key references were checked. Cancel closed unfinished forms without saving. Holds, prerequisites, section capacity, and waitlist ordering were checked, including rollback when an operation could not complete.
 
 <img width="956" height="594" alt="Screenshot 2026-12-02 at 8 18 24 PM" src="https://github.com/user-attachments/assets/d83d816d-907a-4eb3-bd38-7a7b7e6d4f6c" />
+
 *Figure 8: Shows error when trying to add duplicate email.*
+
 <img width="965" height="669" alt="Screenshot 2026-12-02 at 8 18 40 PM" src="https://github.com/user-attachments/assets/89b5470c-9c91-4698-8982-2787b44886df" />
+
 *Figure 9: Shows error when trying to add an empty course.*
+
 The Angular production build completed successfully. Desktop and narrow browser layouts were checked. 
 
 <img width="1206" height="2486" alt="IMG_6070" src="https://github.com/user-attachments/assets/fa3382f0-2264-4887-a59e-5ab1dc334433" />
 <img width="1206" height="2436" alt="IMG_6069" src="https://github.com/user-attachments/assets/7350d3c2-c3d7-4629-987e-3d6f0f81fe57" />
+
 *Figure 10: Mobile Demo screenshots have to scrol to the right to see the rest of the table*
 
 ## Setup and references
